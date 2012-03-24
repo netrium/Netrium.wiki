@@ -1,8 +1,9 @@
 # Making Decisions
 
-Real world contracts include 3 main types of decision making:
+Real world contracts include 4 main types of decision making:
 
-1. Or - when the contract holder has to make one choice or another;
+1. Or - when the contract holder has to make one choice or another at an instant in time;
+2. Anytime - when the contract holder can make once choice or another at any moment in time;
 2. Until - when a contract is valid only until an observable external condition has been met;
 3. Conditional - when a contract only becomes valid upon an observable condition becoming true.
 
@@ -44,9 +45,19 @@ The Decision Tree:
 ## Contract Enablement Upon Events
 
 ```haskell
+contract =  anytime "foo" cparbFoo (one (Financial gbp cash Nothing)) 
 ```
 
 In the above contract (which is also rather abnormal!), the contract acquirer will receive one GBP only once the external observable `cparbFoo` has the value `True`. This is normally used for certain families of options (such as American or Bermudan exercise options).
+
+The Syntax Tree:
+
+![Syntax Tree](http://netrium.org/files/AnytimeFoo.contract.st.svg)
+
+The Decision Tree (note the increased complexity!):
+
+![Decision Tree](http://netrium.org/files/AnytimeFoo.contract.dt.svg)
+
 
 ## Making Conditional Decisions
 
