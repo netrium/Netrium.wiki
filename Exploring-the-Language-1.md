@@ -42,7 +42,7 @@ This now shows as:
 
 ![Syntax Tree](http://netrium.org/files/scale2000then1000GBP.contract.st.svg)
 
-The Decision Tree now shows:
+The Decision Tree - which is the result of execution of the contract as of 1/1/2011 - now shows:
 
 ![Decision Tree](http://netrium.org/files/scale2000then1000GBP.contract.dt.svg)
 
