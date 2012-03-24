@@ -83,6 +83,10 @@ The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/orFoo.contract.dt.svg)
 
+# Next
+
+[The role of Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
+
 # Samples
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
