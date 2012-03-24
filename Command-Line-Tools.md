@@ -28,11 +28,23 @@ As with most com­pilers, the tool provides stdout and stderr access to com­pil
 
 ## Sim­u­lator
 
-The Net­rium Sim­u­lator is used to execute a con­tract. It accepts Inter­me­di­ate Con­tract Format, as well as time series data sets and a set of para­met­ers defin­ing how to execute the con­tract (at what time, until what time etc). The out­put is XML, and may include a resid­ual con­tract in Inter­me­di­ate Con­tract Format should the con­tract not have com­pleted execution.
+The Net­rium Sim­u­lator (known as `simulate`) is used to execute a con­tract. It accepts Inter­me­di­ate Con­tract Format, as well as time series data sets and a set of para­met­ers defin­ing how to execute the con­tract (at what time, until what time etc). The out­put is by default XML, and may include a resid­ual con­tract in Inter­me­di­ate Con­tract Format should the con­tract not have com­pleted execution due to being stopped due to missing observable data or being artificially stopped by the runtime options.
+
+### Command Line Options
+
+Usage: `simulate &lt;contract.xml&gt; &lt;observations.xml&gt; [&lt;output.xml&gt;]
+
+<table>
+<tr><th>Option</th><th>Use</th></tr>
+<tr><td>--xml</td><td>Output in the standard XML based Intermediate Contract Format (default)</td></tr>
+<tr><td>--text</td><td>Output in a readable text format</td></tr>
+<tr><td>--trace</td><td>Outputs a trace of contract steps (useful for debugging).</td></tr>
+<tr><td>--tests</td><td>Run internal tests to validate simulate behavior</td></tr>
+<tr><td>--version</td><td>Outputs the version information</td></tr></table>
 
 ## Visu­al­iser
 
-The Visu­al­iser is a tool used to cre­ate Visu­al­isa­tions of a con­tract that has a Inter­me­di­ate Con­tract Format rep­res­ent­a­tion. These visu­al­isa­tions are of two types: a syn­tax tree, which describes the contract’s struc­ture visu­ally as well as decision tree, which gives a view on how the Net­rium runtime will execute the con­tract. These visu­al­ised con­tracts can be saved in PNG, GraphViz Dot and SVG formats.
+The Visu­al­iser (known as `visualise`) is a tool used to cre­ate Visu­al­isa­tions of a con­tract that has a Inter­me­di­ate Con­tract Format rep­res­ent­a­tion. These visu­al­isa­tions are of two types: a syn­tax tree, which describes the contract’s struc­ture visu­ally as well as decision tree, which gives a view on how the Net­rium runtime will execute the con­tract. These visu­al­ised con­tracts can be saved in PNG, GraphViz Dot and SVG formats.
 
 Note: Visualise requires GraphViz to be installed.
 
