@@ -4,7 +4,7 @@ Netrium is a Haskell based Domain Specific Language.
 
 # Language Core Con­cepts
 
-_Note: Images on this page and others are in the Scalable Vector Graphic format._
+_Note: Images on this page and others are in the Scalable Vector Graphic and Portable Network Graphics formats._
 
 The simplest way to under­stand the lan­guage is to look at a the most basic of contracts - the receipt of 1 GBP at the moment of contract acquisition:
 
@@ -49,6 +49,18 @@ contract = One (Financial gbp cash (Just (Portfolio "cash")))
 ## Compiled Source
 
 Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), the system outputs an executable XML representation of the contract. This executable representation can then be run through the [visualisation process](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), which provide two important views on the contract:
+
+### Sample XML Contract
+
+```xml
+<?xml version="1.0"?>
+<One>
+  <Financial>
+     <Currency>gbp</Currency>
+     <CashFlowType>cash</CashFlowType>
+  </Financial>
+</One>
+```
 
 ### Syntax Tree
 
