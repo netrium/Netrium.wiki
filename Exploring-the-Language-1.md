@@ -46,6 +46,22 @@ The Decision Tree now shows:
 
 ![Decision Tree](http://netrium.org/files/scale2000then1000GBP.contract.dt.svg)
 
+## Introducing Time into a contract
+
+```haskell
+contract = when (at (date 2013 1 1)) (one (Financial gbp cash Nothing))
+```
+
+The above contract, as long as it is acquired before 1 January 2013, will deliver one GBP to the acquirer at exactly 00:00:00 on 1 January 2013.
+
+The Syntax Tree:
+
+![Syntax Tree](http://netrium.org/files/when201311oneGBP.contract.st.svg)
+
+The Decision Tree:
+
+![Decision Tree](http://netrium.org/files/when201311oneGBP.contract.dt.svg)
+
 # Samples
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
