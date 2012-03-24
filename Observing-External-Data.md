@@ -16,6 +16,23 @@ Through the Netrium Contract Engineer (a part of the commercial toolset), the ob
 
 ![Edit Foo](http://netrium.org/files/PrepareFooObs.png)
 
+Which is simply a user interface on top of the observable XML file, which for the above screenshot is:
+
+```xml
+   <?xml version="1.0"?>
+   <SimulationInputs> 
+       <Time>2012-03-24 09:25:01 UTC</Time>
+       <ObservationSeries var="cpardFoo" type="Double">
+           <SeriesEntry>
+             <Time>2010-03-24 00:00:00 UTC</Time>
+             <Double>1000</Double>
+           </SeriesEntry>
+           <SeriesUnbounded/> 
+       </ObservationSeries> 
+       <Choices/> 
+   </SimulationInputs>
+```
+
 # Next
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
