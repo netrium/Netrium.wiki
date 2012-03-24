@@ -83,3 +83,7 @@ Before tak­ing you through some more examples of how con­tracts are con­struc
 <tr><td>Financial</td><td>This allows us to model a Fin­an­cial contract.</td></tr>
 <tr><td>Physical</td><td>This allows us to model a Phys­ical contract.</td></tr>
 </table>
+
+# Samples
+
+A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
