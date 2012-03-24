@@ -110,6 +110,10 @@ contract = scale 1000 (one (Financial gbp cash Nothing))
 
 The `scale` keyword acts as a multiplier. It is used to multiply the child contract by a factor. In the above example, the contract acquirer now receives 1,000 GBP at the moment of contract acquisition.
 
+The Syntax Tree for this contract:
+
+![Decision Tree](http://netrium.org/files/scale1000GBP.contract.st.svg)
+
 The Decision Tree now shows:
 
 ![Decision Tree](http://netrium.org/files/scale1000GBP.contract.dt.svg)
