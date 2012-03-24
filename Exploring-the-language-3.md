@@ -58,8 +58,23 @@ The Decision Tree (note the increased complexity!):
 
 ![Decision Tree](http://netrium.org/files/AnytimeFoo.contract.dt.svg)
 
-
 ## Making Conditional Decisions
+
+Sometimes, contracts need to do one thing or another, based not upon a contractual decision, but rather due to an external observable - for example, a Barrier Option.
+
+```haskell
+contract =  cond cparbFoo (one (Financial gbp cash Nothing)) (one (Financial eur cash Nothing)) 
+```
+
+The above contract works as follows: if, at the moment of acquisition, the external observable `cparbFoo` is True, the acquirer receives one GBP, otherwise one EUR.
+
+The Syntax Tree:
+
+![Syntax Tree](http://netrium.org/files/CondFoo.contract.st.svg)
+
+The Decision Tree (note the increased complexity!):
+
+![Decision Tree](http://netrium.org/files/CondFoo.contract.dt.svg)
 
 
 # Next
