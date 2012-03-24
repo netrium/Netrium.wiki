@@ -10,9 +10,19 @@ All the com­mand line tools either pro­duce or con­sume the Inter­me­di­at
 
 ## Com­piler
 
-The Net­rium Com­piler is used to com­pile the Haskell code and pro­duce the out­put Inter­me­di­ate Con­tract Format. It accepts the ori­ginal Haskell source file, plus an optional list of addi­tional mod­ules (for example, Net­rium includes a core lib­rary as well as an exten­ded Option lib­rary).
+The Net­rium Com­piler (normalise) is used to com­pile the Haskell code and pro­duce the out­put Inter­me­di­ate Con­tract Format. It accepts the ori­ginal Haskell source file, plus an optional list of addi­tional mod­ules (for example, Net­rium includes a core lib­rary as well as an exten­ded Option lib­rary).
 
 As with most com­pilers, the tool provides stdout and stderr access to com­piler errors, which can eas­ily be integ­rated into Con­tinu­ous Build environments.
+
+### Command Line Options
+
+<table>
+<tr><th>Option</th><th>Use</th></tr>
+<tr><td>--obs-db=obsdb.xml</td><td>Specifies the Observable database (obsdb.xml)</td></tr>
+<tr><td>--units-db=unitsdb.xml</td><td>Specifies the Units database (unitsdb.xml)</td></tr>
+<tr><td>--import-dir=DIR</td><td>Specifies the folder to reference for modules referenced in the ```import``` statements</td></tr>
+<tr><td>--fast</td><td>Outputs Intermediate Contract Language without any whitespace or pretty print formatting. Can reduce file size dramatically.</td></tr>
+<tr><td>--version</td><td>Outputs the version information</td></tr></table>
 
 ## Sim­u­lator
 
