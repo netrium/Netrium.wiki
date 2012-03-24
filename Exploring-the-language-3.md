@@ -1,5 +1,11 @@
 # Making Decisions
 
+Real world contracts include 3 main types of decision making:
+
+1. Or - when the contract holder has to make one choice or another;
+2. Until - when a contract is valid only until a observable external condition has been met;
+3. Conditional - when a contract only becomes valid upon an observable condition becoming true.
+
 ## Introducing Optionality
 
 The `or` keyword allows the contract to make a decision. Decisions must always be supplied - with a timestamp that they were made at - in the Observable database. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
