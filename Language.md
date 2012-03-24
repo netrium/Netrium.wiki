@@ -67,11 +67,13 @@ This is the pretty-printed output of the Netrium Compiler for the above contract
 ### Syntax Tree
 
 The Syntax Tree shows the structure of the contract, and can be invaluable in understanding path-dependant contracts. For the above simple example, the tree is:
+
 ![Syntax Tree](http://netrium.org/files/Contract-Tree.png)
 
 ### Decision Tree
 
 The Decision Tree shows the operational semantics of the contract. For the above sample, when setting acquisition time to 00:00:00 on 1/1/2011 is:
+
 ![Decision Tree](http://netrium.org/files/Execution-Tree.png)
 
 
