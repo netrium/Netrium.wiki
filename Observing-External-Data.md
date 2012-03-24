@@ -12,7 +12,7 @@ The Syntax Tree shows this as follows:
 
 ![Syntax Tree](http://netrium.org/files/extObsFoo.contract.st.svg)
 
-Through the Netrium Contract Engineer (a part of the commercial toolset), the observable can be edited as follows:
+Through the [Netrium Contract Engineer](http://netrium.org/technology/netrium-contract-engineer/) (a part of the commercial toolset), the observable can be edited as follows:
 
 ![Edit Foo](http://netrium.org/files/PrepareFooObs.png)
 
