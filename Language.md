@@ -23,7 +23,7 @@ This example is broken down into the fol­low­ing elements:
     <td>One</td><td>this means that at the time of acquis­i­tion of the con­tract, the acquirer receives One of some­thing. One is part of the core com­bin­ator lib­rary built into Netrium.</td>
   </tr>
   <tr>
-    <td>Financial</td><td>this means that the some­thing is Financial</td>
+    <td>Financial</td><td>this means that the some­thing is Financial (as opposed to Physical)</td>
   </tr>
 <tr>
     <td>gbp</td><td>this fur­ther defines the Fin­an­cial as being held in the cur­rency of GBP (see <a href="https://github.com/netrium/Netrium/wiki/Static-Data">Static Data</a> for more information on this).</td>
