@@ -52,6 +52,8 @@ Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/
 
 ### Sample XML Contract
 
+This is the pretty-printed output of the Netrium Compiler for the above contract:
+
 ```xml
 <?xml version="1.0"?>
 <One>
