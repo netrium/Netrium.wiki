@@ -84,6 +84,20 @@ Before tak­ing you through some more examples of how con­tracts are con­struc
 <tr><td>Physical</td><td>This allows us to model a Phys­ical contract.</td></tr>
 </table>
 
+# Increasing the Complexity
+
+## Joining two contracts
+
+The following sample contract extends the top contract by adding a payment (`give`) of one EUR at the time of acquisition.
+
+```haskell
+contract = one (Financial gbp cash Nothing) `and` give (one (Financial eur cash Nothing))
+```
+
+The Decision Tree now shows this as follows:
+
+![Decision Tree](http://netrium.org/files/receiveGBPandgiveEUR.contract.dt.svg)
+
 # Samples
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
