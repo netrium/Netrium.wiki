@@ -102,6 +102,18 @@ The Decision Tree now shows this as follows:
 
 ![Decision Tree](http://netrium.org/files/receiveGBPandgiveEUR.contract.dt.svg)
 
+## Going beyond One
+
+```haskell
+contract = scale 1000 (one (Financial gbp cash Nothing))
+```
+
+The `scale` keyword acts as a multiplier. It is used to multiply the child contract by a factor. In the above example, the contract acquirer now receives 1,000 GBP at the moment of contract acquisition.
+
+The Decision Tree now shows:
+
+![Decision Tree](http://netrium.org/files/scale1000GBP.contract.dt.svg)
+
 # Samples
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
