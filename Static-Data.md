@@ -8,4 +8,4 @@ These elements are:
 * Locations, for example: nbp, uk, eu, ara, amprionHVG etc.
 * Currencies, for example: gbp, eur, usd, yen etc.
 
-Once declared in the Units.db.xml file, they can be used as if they were a part of the language.
+Once declared in the Units.db.xml file, they can be used as if they were a part of the language. Note that this means that the declared items must comply with Haskell naming conventions - i.e. they must be a single word, and start with a lowercase letter.
