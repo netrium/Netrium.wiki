@@ -9,7 +9,7 @@ Real world contracts include 4 main types of decision making:
 
 ## Introducing Optionality
 
-The `or` keyword allows the contract to make a decision at a precise moment in time (for example, with a European option). Decisions must always be supplied - with a timestamp that they were made at - in the Observable database. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
+The `or` keyword allows the contract to make a decision at a precise moment in time (for example, with a European option). Decisions must always be supplied - with a timestamp that they were made at - in the [Observable database](https://github.com/netrium/Netrium/wiki/Observing-External-Data). This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
 
 ```haskell
 contract =  or "foo" (one (Financial gbp cash Nothing)) Zero
@@ -48,7 +48,7 @@ The Decision Tree:
 contract =  anytime "foo" cparbFoo (one (Financial gbp cash Nothing)) 
 ```
 
-In the above contract (which is also rather abnormal!), the contract acquirer will receive one GBP only once the external observable `cparbFoo` has the value `True`. This is normally used for certain families of options (such as American or Bermudan exercise options).
+In the above contract (which is also rather abnormal!), the contract acquirer will receive one GBP only once the [external observable](https://github.com/netrium/Netrium/wiki/Observing-External-Data) `cparbFoo` has the value `True`. This is normally used for certain families of options (such as American or Bermudan exercise options).
 
 The Syntax Tree:
 
@@ -60,7 +60,7 @@ The Decision Tree (note the increased complexity!):
 
 ## Making Conditional Decisions
 
-Sometimes, contracts need to do one thing or another, based not upon a contractual decision, but rather due to an external observable - for example, a Barrier Option.
+Sometimes, contracts need to do one thing or another, based not upon a contractual decision, but rather due to an [external observable](https://github.com/netrium/Netrium/wiki/Observing-External-Data) - for example, a Barrier Option.
 
 ```haskell
 contract =  cond cparbFoo (one (Financial gbp cash Nothing)) (one (Financial eur cash Nothing)) 
