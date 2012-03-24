@@ -1,6 +1,6 @@
 # Increasing the Complexity
 
-Through the power of combinators, the simple language elements can construct highly complex contracts with relative ease.
+Through the power of combinators, the simple language elements be used to construct highly complex contracts with relative ease.
 
 ## Joining two contracts
 
@@ -63,6 +63,25 @@ The Syntax Tree:
 The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/when201311oneGBP.contract.dt.svg)
+
+## Introducing Optionality
+
+The `or` keyword allows the contract to make a decision. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
+
+```haskell
+contract =  or "foo" (one (Financial gbp cash Nothing)) Zero
+```
+
+In the above example, the decision named 'foo' must be supplied by the contract acquirer. If they select to take the option 'foo', they will receive one GBP, otherwise Zero.
+
+
+The Syntax Tree:
+
+![Syntax Tree](http://netrium.org/files/orFoo1.contract.dt.svg)
+
+The Decision Tree:
+
+![Decision Tree](http://netrium.org/files/orFoo.contract.dt.svg)
 
 # Samples
 
