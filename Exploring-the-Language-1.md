@@ -64,29 +64,6 @@ The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/when201311oneGBP.contract.dt.svg)
 
-## Introducing Optionality
-
-The `or` keyword allows the contract to make a decision. Decisions must always be supplied - with a timestamp that they were made at - in the Observable database. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
-
-```haskell
-contract =  or "foo" (one (Financial gbp cash Nothing)) Zero
-```
-
-In the above example, the decision named 'foo' must be supplied by the contract acquirer. If they select to take the option 'foo', they will receive one GBP, otherwise Zero.
-
-
-The Syntax Tree:
-
-![Syntax Tree](http://netrium.org/files/orFoo1.contract.st.svg)
-
-The Decision Tree:
-
-![Decision Tree](http://netrium.org/files/orFoo.contract.dt.svg)
-
 # Next
 
-[The role of Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
-
-# Samples
-
-A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
+[Making Decisions](https://github.com/netrium/Netrium/wiki/Exploring-the-language-3)
