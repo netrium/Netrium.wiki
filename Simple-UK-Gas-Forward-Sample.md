@@ -1,5 +1,4 @@
-
-The following sample captures the physical and cash flows found in a simple monthly UK Gas Forward delivering 100 Therms per day for each day in April 2012. There is some form of fee (a 'generalFee' - these are defined in a separate configuration file).
+The following sample captures the physical and cash flows found in a simple monthly UK Gas Forward delivering 1000 Therms per day on the UK NBP Market for each day in April 2012, at a price of 67 pence per therm. There is a generic fee (a 'generalFee' - these are defined in a separate configuration file) of 100 GBP which is paid at the moment of acquisition.
 
 ```haskell
 import Common
