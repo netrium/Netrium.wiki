@@ -120,6 +120,20 @@ The Decision Tree now shows:
 
 ![Decision Tree](http://netrium.org/files/scale1000GBP.contract.dt.svg)
 
+`scale` can be added to a contract many times. There are times that this can be useful, especially when working with multiple independent external observables.
+
+```haskell
+contract = scale 2000 (scale 1000 (one (Financial gbp cash Nothing)))
+```
+
+This now shows as:
+
+![Syntax Tree](http://netrium.org/files/scale2000then1000GBP.contract.st.svg)
+
+The Decision Tree now shows:
+
+![Decision Tree](http://netrium.org/files/scale2000then1000GBP.contract.dt.svg)
+
 # Samples
 
 A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
