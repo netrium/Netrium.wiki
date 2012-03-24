@@ -1,5 +1,7 @@
 # Increasing the Complexity
 
+Through the power of combinators, the simple language elements can construct highly complex contracts with relative ease.
+
 ## Joining two contracts
 
 The following sample contract extends the top contract by adding a payment (`give`) of one EUR to the existing receipt of one GBP at the time of acquisition.
