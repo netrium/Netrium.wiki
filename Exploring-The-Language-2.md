@@ -27,3 +27,6 @@ The Decision Tree clearly shows the impact of time - in this case, the contract 
 
 ![Impact of Time](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
 
+# Next
+
+A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
