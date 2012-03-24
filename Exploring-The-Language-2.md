@@ -1,5 +1,30 @@
 # The role of Time
 
-Time is a critical element to Netrium. When executing a contract via `simulate`, a key parameter is the contract acquisition time. 
+Time is a critical element to Netrium. When executing a contract via `simulate`, a key parameter is the contract acquisition time. Take the following example:
 
-## Contract elements in the past are lost
+```haskell
+import Common
+
+contract =
+   forward
+       (fixedFee generalFee 100)
+       (Market gas thm nbp)
+       1000
+       0.67 gbp cash
+       [ (date 2010 12 31), (date 2011 1 1) ]
+       [ (date 2010 12 31), (date 2011 1 1) ]
+```
+
+In the above example, the following happen: at the moment of contract acquisition, the acquirer pays a 100 GBP fee. Then, at 00:00:00 on 31 December 2010, 670 GBP are paid and 1000 Therms of UK NBP Gas are received. The same for 00:00:00 on 1 January 2011. 
+
+The Syntax Tree for this contract looks like [direct link](http://netrium.org/files/ImpactOfTime.contract.st.svg):
+
+![Impact of Time](http://netrium.org/files/ImpactOfTime.contract.st.svg)
+
+Note how the syntax tree shows the 31 December 2010 events as well as the 1 January 2011 events.
+
+The Decision Tree clearly shows the impact of time - in this case, the contract was acquired at 00:00:00 on 01 January 2011. Netrium will simply discard any contract events which have happened in the past, as is the case with real world financial contracts. [Direct Link](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
+
+
+![Impact of Time](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
+
