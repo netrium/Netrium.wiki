@@ -4,7 +4,7 @@ The following worked through samples show how to build typical Energy Derivative
 
 ## Simple UK Gas Forward
 
-The following sample captures the physical and cash flows found in a simple monthly UK Gas Forward delivering 100 Therms per day for each day in April 2012.
+The following sample captures the physical and cash flows found in a simple monthly UK Gas Forward delivering 100 Therms per day for each day in April 2012. There is some form of fee (a 'generalFee' - these are defined in a separate configuration file).
 
 ```haskell
 import Common
@@ -18,3 +18,9 @@ contract =
        [ date 2012 4 d | d <- [1..30] ]
        [ date 2012 4 d | d <- [1..30] ]
 ```
+
+### Syntax Tree
+
+![Syntax Tree for Simple Forward](http://netrium.org/files/SimpleForward.contract.st.svg)
+
+Looking at the Syntax Tree, it is clear that there are two key paths through this contract - the Physical gas in one path, and the Financial cash in the other. These are separate to allow for independent schedules for the Physical Gas and the Financial cash flows, as is normally found.
