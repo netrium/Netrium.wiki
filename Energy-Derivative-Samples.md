@@ -29,7 +29,7 @@ Looking at the Syntax Tree, it is clear that there are two key paths through thi
 
 ### Decision Tree
 
-This is the Decision Tree in SVG, as created by the Visualise command line tool. You may want to open it full screen by clicking [here](http://netrium.org/files/SimpleForward.contract.dt.svg). 
+This is the Decision Tree in SVG, as created by the Visualise command line tool with the contract aquisition date/time set to 00:00:00 on 2011-1-1. Note that it also uses the elipsis representation for items beyond the configured depth limit. You may want to open it full screen by clicking [here](http://netrium.org/files/SimpleForward.contract.dt.svg). 
 
 ![Decision Tree for Simple Forward](http://netrium.org/files/SimpleForward.contract.dt.svg)
 
