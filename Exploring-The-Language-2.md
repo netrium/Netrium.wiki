@@ -23,8 +23,7 @@ The Syntax Tree for this contract looks like [direct link](http://netrium.org/fi
 
 Note how the syntax tree shows the 31 December 2010 events as well as the 1 January 2011 events.
 
-The Decision Tree clearly shows the impact of time - in this case, the contract was acquired at 00:00:00 on 01 January 2011. Netrium will simply discard any contract events which have happened in the past, as is the case with real world financial contracts. [Direct Link](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
-
+The Decision Tree clearly shows the impact of time - in this case, the contract was acquired at 00:00:00 on 01 January 2011. Netrium will simply discard any contract events which have happened in the past, as is the case with real world financial contracts. [Direct Link](http://netrium.org/files/ImpactOfTime.contract.dt.svg).
 
 ![Impact of Time](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
 
