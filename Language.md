@@ -4,7 +4,7 @@ Netrium is a Haskell based Domain Specific Language.
 
 # Language Core Con­cepts
 
-_Note: Images on this page are in the Scalable Vector Graphic format._
+_Note: Images on this page and others are in the Scalable Vector Graphic format._
 
 The simplest way to under­stand the lan­guage is to look at a the most basic of contracts - the receipt of 1 GBP at the moment of contract acquisition:
 
