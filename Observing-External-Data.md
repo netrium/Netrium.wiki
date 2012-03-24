@@ -16,7 +16,7 @@ Through the Netrium Contract Engineer (a part of the commercial toolset), the ob
 
 ![Edit Foo](http://netrium.org/files/PrepareFooObs.png)
 
-Which is simply a user interface on top of the observable XML file, which for the above screenshot is:
+Which is simply a user interface on top of the observable XML file:
 
 ```xml
    <?xml version="1.0"?>
@@ -32,6 +32,10 @@ Which is simply a user interface on top of the observable XML file, which for th
        <Choices/> 
    </SimulationInputs>
 ```
+
+After execution, the results returned show the Observable in action:
+
+![Edit Foo](http://netrium.org/files/ViewFooObsResult.png)
 
 # Next
 
