@@ -16,6 +16,8 @@ As with most com­pilers, the tool provides stdout and stderr access to com­pil
 
 ### Command Line Options
 
+Usage: `normalise [options] <input> [<output.xml>]`
+
 <table>
 <tr><th>Option</th><th>Use</th></tr>
 <tr><td>--obs-db=obsdb.xml</td><td>Specifies the Observable database (obsdb.xml)</td></tr>
@@ -49,6 +51,8 @@ The Visu­al­iser (known as `visualise`) is a tool used to cre­ate Visu­al­i
 Note: Visualise requires GraphViz to be installed.
 
 ### Command Line Options
+
+Usage: `visualise <contract.xml> [<output>]`
 
 <table>
 <tr><th>Option</th><th>Use</th></tr>
