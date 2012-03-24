@@ -26,10 +26,10 @@ This example is broken down into the fol­low­ing elements:
     <td>Financial</td><td>this means that the some­thing is Financial</td>
   </tr>
 <tr>
-    <td>gbp</td><td>this fur­ther defines the Fin­an­cial as being held in the cur­rency of GBP (see [Static Data](https://github.com/netrium/Netrium/wiki/Static-Data) for more information on this).</td>
+    <td>gbp</td><td>this fur­ther defines the Fin­an­cial as being held in the cur­rency of GBP (see <a href="https://github.com/netrium/Netrium/wiki/Static-Data">Static Data</a>) for more information on this).</td>
   </tr>
 <tr>
-    <td>cash</td><td>this fur­ther defines the Fin­an­cial as rep­res­ent­ing a cash­flow type of ‘cash’ (see [Static Data](https://github.com/netrium/Netrium/wiki/Static-Data) for more information on this).</td>
+    <td>cash</td><td>this fur­ther defines the Fin­an­cial as rep­res­ent­ing a cash­flow type of ‘cash’ (see <a href="https://github.com/netrium/Netrium/wiki/Static-Data">Static Data</a> for more information on this).</td>
   </tr>
 <tr>
     <td>Nothing</td><td>this sets the Portfolio to Haskell's null - for the sample, it is not relevant. If you're curious, Portfolio is defined as 
