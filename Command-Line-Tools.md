@@ -19,13 +19,11 @@ As with most com­pilers, the tool provides stdout and stderr access to com­pil
 <table>
 <tr><th>Option</th><th>Use</th></tr>
 <tr><td>
-```
---obs-db=obsdb.xml
-```
+`--obs-db=obsdb.xml`
 </td><td>Specifies the Observable database (obsdb.xml)</td></tr>
 <tr><td>--units-db=unitsdb.xml</td><td>Specifies the Units database (unitsdb.xml)</td></tr>
 <tr><td>--import-dir=DIR</td><td>Specifies the folder to reference for modules referenced in the 
-```import```
+`import`
  statements</td></tr>
 <tr><td>--fast</td><td>Outputs Intermediate Contract Language without any whitespace or pretty print formatting. Can reduce file size dramatically.</td></tr>
 <tr><td>--version</td><td>Outputs the version information</td></tr></table>
