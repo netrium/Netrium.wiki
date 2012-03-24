@@ -29,4 +29,4 @@ The Decision Tree clearly shows the impact of time - in this case, the contract 
 
 # Next
 
-A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
+[Observing External Data](https://github.com/netrium/Netrium/wiki/Observing-External-Data)
