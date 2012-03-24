@@ -88,11 +88,15 @@ Before tak­ing you through some more examples of how con­tracts are con­struc
 
 ## Joining two contracts
 
-The following sample contract extends the top contract by adding a payment (`give`) of one EUR at the time of acquisition.
+The following sample contract extends the top contract by adding a payment (`give`) of one EUR to the existing receipt of one GBP at the time of acquisition.
 
 ```haskell
 contract = one (Financial gbp cash Nothing) `and` give (one (Financial eur cash Nothing))
 ```
+
+The Syntax Tree is now:
+
+![Syntax Tree](http://netrium.org/files/receiveGBPandgiveEUR.contract.st.svg)
 
 The Decision Tree now shows this as follows:
 
