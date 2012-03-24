@@ -86,4 +86,6 @@ Before tak­ing you through some more examples of how con­tracts are con­struc
 <tr><td>Physical</td><td>This allows us to model a Phys­ical contract.</td></tr>
 </table>
 
-Next: [exploring the language](https://github.com/netrium/Netrium/wiki/Exploring-the-Language-1)
+## Next
+
+[Increasing the Complexity](https://github.com/netrium/Netrium/wiki/Exploring-the-Language-1)
