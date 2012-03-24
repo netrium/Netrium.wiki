@@ -21,7 +21,7 @@ contract =
 
 ### Syntax Tree
 
-This is the Syntax Tree in SVG, as created by the Visualise command line tool. You may want to open it full screen by clicking [here](http://netrium.org/files/SimpleForward.contract.st.svg).
+This is the Syntax Tree in SVG, as created by the Visualise command line tool. You may want to open it full screen by clicking [here](http://netrium.org/files/SimpleForward.contract.st.svg). You may notice that the lower right elements contain nothing but an elipsis (...) - this is because the depth exceeded the limit used as a command line argument to the visualise tool. This can be set to any arbitrary number, however, for very complex contracts this can lead to very large SVG files.
 
 ![Syntax Tree for Simple Forward](http://netrium.org/files/SimpleForward.contract.st.svg)
 
