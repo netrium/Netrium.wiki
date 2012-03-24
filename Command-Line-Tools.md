@@ -32,4 +32,19 @@ The Net­rium Sim­u­lator is used to execute a con­tract. It accepts Inter­m
 
 ## Visu­al­iser
 
-The Visu­al­iser is a tool used to cre­ate Visu­al­isa­tions of a con­tract that has a Inter­me­di­ate Con­tract Format rep­res­ent­a­tion. These visu­al­isa­tions are of two types: a syn­tax tree, which describes the contract’s struc­ture visu­ally as well as decision tree, which gives a view on how the Net­rium runtime will execute the con­tract. These visu­al­ised con­tracts can be saved in PNG, PDF and SVG formats.
+The Visu­al­iser is a tool used to cre­ate Visu­al­isa­tions of a con­tract that has a Inter­me­di­ate Con­tract Format rep­res­ent­a­tion. These visu­al­isa­tions are of two types: a syn­tax tree, which describes the contract’s struc­ture visu­ally as well as decision tree, which gives a view on how the Net­rium runtime will execute the con­tract. These visu­al­ised con­tracts can be saved in PNG, GraphViz Dot and SVG formats.
+
+Note: Visualise requires GraphViz to be installed.
+
+### Command Line Options
+
+<table>
+<tr><th>Option</th><th>Use</th></tr>
+<tr><td>--syntax-tree</td><td>Outputs the Syntax Tree</td></tr>
+<tr><td>--decision-tree</td><td>Outputs the contract Decision Tree</td></tr>
+<tr><td>--start-time=TIME</td><td>Required for Decision Tree mode. This is the time at which the contract is acquired.</td></tr>
+<tr><td>--tree-depth=NUM</td><td>Limits the tree depth to a fixed amount. Default is 8.</td></tr>
+<tr><td>--svg</td><td>Outputs a SVG file</td></tr>
+<tr><td>--png</td><td>Outputs a PNG file. Depending on the operating system, the size of PNG may be constrained by the GraphViz runtime. SVG is recommended for all complex contracts.</td></tr>
+<tr><td>--dot</td><td>Outputs a GraphViz dot file.</td></tr>
+<tr><td>--version</td><td>Outputs the version information</td></tr></table>
