@@ -32,7 +32,7 @@ The Net­rium Sim­u­lator (known as `simulate`) is used to execute a con­trac
 
 ### Command Line Options
 
-Usage: `simulate &lt;contract.xml&gt; &lt;observations.xml&gt; [&lt;output.xml&gt;]`
+Usage: `simulate <&lt;contract.xml&gt; &lt;observations.xml&gt; [&lt;output.xml&gt;]`
 
 <table>
 <tr><th>Option</th><th>Use</th></tr>
