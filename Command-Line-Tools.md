@@ -1,0 +1,23 @@
+# Com­mand Line Tools
+
+Whilst the Net­rium Con­tract Engin­eer is the most pro­duct­ive mech­an­ism to develop and sim­u­late con­tracts, there are times when a com­mand line tool may be more appro­pri­ate for a par­tic­u­lar devel­op­ment workflow.
+
+Net­rium offers three com­mand line tools, all of which are cross plat­form and have been extens­ively tested on Linux, Microsoft Win­dows and OS X.
+
+## Inter­me­di­ate Con­tract Format
+
+All the com­mand line tools either pro­duce or con­sume the Inter­me­di­ate Con­tract Format. This XML based rep­res­ent­a­tion of a con­tract is the basis for execut­ing the con­tract and can be cross com­piled into other tech­no­lo­gies, such as C. Once in the Inter­me­di­ate Con­tract Format, the Con­tract is no longer in a Haskell form.
+
+## Com­piler
+
+The Net­rium Com­piler is used to com­pile the Haskell code and pro­duce the out­put Inter­me­di­ate Con­tract Format. It accepts the ori­ginal Haskell source file, plus an optional list of addi­tional mod­ules (for example, Net­rium includes a core lib­rary as well as an exten­ded Option lib­rary).
+
+As with most com­pilers, the tool provides stdout and stderr access to com­piler errors, which can eas­ily be integ­rated into Con­tinu­ous Build environments.
+
+## Sim­u­lator
+
+The Net­rium Sim­u­lator is used to execute a con­tract. It accepts Inter­me­di­ate Con­tract Format, as well as time series data sets and a set of para­met­ers defin­ing how to execute the con­tract (at what time, until what time etc). The out­put is XML, and may include a resid­ual con­tract in Inter­me­di­ate Con­tract Format should the con­tract not have com­pleted execution.
+
+## Visu­al­iser
+
+The Visu­al­iser is a tool used to cre­ate Visu­al­isa­tions of a con­tract that has a Inter­me­di­ate Con­tract Format rep­res­ent­a­tion. These visu­al­isa­tions are of two types: a syn­tax tree, which describes the contract’s struc­ture visu­ally as well as decision tree, which gives a view on how the Net­rium runtime will execute the con­tract. These visu­al­ised con­tracts can be saved in PNG, PDF and SVG formats.
