@@ -80,7 +80,3 @@ The Decision Tree:
 # Next
 
 [The role of Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
-
-# Samples
-
-A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
