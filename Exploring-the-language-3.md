@@ -72,7 +72,7 @@ The Syntax Tree:
 
 ![Syntax Tree](http://netrium.org/files/CondFoo.contract.st.svg)
 
-The Decision Tree (note the increased complexity!):
+The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/CondFoo.contract.dt.svg)
 
