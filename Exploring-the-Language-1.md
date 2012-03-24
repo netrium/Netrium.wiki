@@ -1,6 +1,6 @@
 # Increasing the Complexity
 
-Through the power of combinators, the simple language elements be used to construct highly complex contracts with relative ease.
+Through the power of combinators, the simple language elements be used to construct highly complex contracts with relative ease. Note, that unless otherwise specified, all Decision Tree visualisations have the acquisition time set to 2011-01-01 00:00:00.
 
 ## Joining two contracts
 
@@ -77,7 +77,7 @@ In the above example, the decision named 'foo' must be supplied by the contract 
 
 The Syntax Tree:
 
-![Syntax Tree](http://netrium.org/files/orFoo1.contract.dt.svg)
+![Syntax Tree](http://netrium.org/files/orFoo1.contract.st.svg)
 
 The Decision Tree:
 
