@@ -3,7 +3,7 @@
 Real world contracts include 3 main types of decision making:
 
 1. Or - when the contract holder has to make one choice or another;
-2. Until - when a contract is valid only until a observable external condition has been met;
+2. Until - when a contract is valid only until an observable external condition has been met;
 3. Conditional - when a contract only becomes valid upon an observable condition becoming true.
 
 ## Introducing Optionality
@@ -23,6 +23,33 @@ The Syntax Tree:
 The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/orFoo.contract.dt.svg)
+
+## Contract Termination Upon Events
+
+```haskell
+contract =  until cparbFoo (one (Financial gbp cash Nothing)) 
+```
+
+In the above contract (which is rather abnormal!), the contract acquirer will receive one GBP unless at the moment of acquisition, the external observable `cparbFoo` has the value `True`. This is normally used for certain families of options.
+
+The Syntax Tree:
+
+![Syntax Tree](http://netrium.org/files/UntilFoo.contract.st.svg)
+
+The Decision Tree:
+
+![Decision Tree](http://netrium.org/files/UntilFoo.contract.dt.svg)
+
+
+## Contract Enablement Upon Events
+
+```haskell
+```
+
+In the above contract (which is also rather abnormal!), the contract acquirer will receive one GBP only once the external observable `cparbFoo` has the value `True`. This is normally used for certain families of options (such as American or Bermudan exercise options).
+
+## Making Conditional Decisions
+
 
 # Next
 
