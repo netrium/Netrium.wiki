@@ -66,7 +66,7 @@ The Decision Tree:
 
 ## Introducing Optionality
 
-The `or` keyword allows the contract to make a decision. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
+The `or` keyword allows the contract to make a decision. Decisions must always be supplied - with a timestamp that they were made at - in the Observable database. This can be used to support options and other path dependent contracts. `or` is always accompanied by a label, which allows the decision to be addressed at runtime.
 
 ```haskell
 contract =  or "foo" (one (Financial gbp cash Nothing)) Zero
