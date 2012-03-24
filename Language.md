@@ -32,7 +32,7 @@ This example is broken down into the fol­low­ing elements:
     <td>cash</td><td>this fur­ther defines the Fin­an­cial as rep­res­ent­ing a cash­flow type of ‘cash’ (see <a href="https://github.com/netrium/Netrium/wiki/Static-Data">Static Data</a> for more information on this).</td>
   </tr>
 <tr>
-    <td>Nothing</td><td>this sets the Portfolio to nothing (Nothing as defined in Haskell's <a href="http://www.haskell.org/ghc/docs/6.10.2/html/libraries/base/Data-Maybe.html">Maybe datatype</a>) - for the sample, it is not relevant. If you're curious, Portfolio is defined as 
+    <td>Nothing</td><td>this sets the Portfolio to nothing (Nothing as defined in Haskell's <a href="http://www.haskell.org/ghc/docs/6.10.2/html/libraries/base/Data-Maybe.html">Maybe datatype</a>) as for this sample, it is not relevant. If you're curious, Portfolio is defined as 
 ```haskell
 Maybe Portfolio
 ```
