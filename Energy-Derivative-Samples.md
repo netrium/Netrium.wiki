@@ -21,6 +21,8 @@ contract =
 
 ### Syntax Tree
 
+This is the Syntax Tree in SVG, as created by the Visualise command line tool. You may want to open it full screen by clicking [here](http://netrium.org/files/SimpleForward.contract.st.svg).
+
 ![Syntax Tree for Simple Forward](http://netrium.org/files/SimpleForward.contract.st.svg)
 
 Looking at the Syntax Tree, it is clear that there are two key paths through this contract - the Physical gas in one path, and the Financial cash in the other. These are separate to allow for independent schedules for the Physical Gas and the Financial cash flows, as is normally found.
