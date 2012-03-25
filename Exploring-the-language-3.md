@@ -1,6 +1,6 @@
 # Making Decisions
 
-[Increasing the Complexity](https://github.com/netrium/Netrium/wiki/Exploring-the-Language-1)
+Return to [Increasing the Complexity](https://github.com/netrium/Netrium/wiki/Exploring-the-Language-1)
 
 Real world contracts include 4 main types of decision making:
 
