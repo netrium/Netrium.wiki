@@ -22,4 +22,4 @@ This assumes that you have the Haskell Platform and GraphViz installed.
 
 ## Note on OS X
 
-In newer versions of XCode, the standard /Developer/ folder has been removed. The Haskell Platforms released in 2011 assume that gcc is housed in /Developer/, so this may cause build failure. Please see the Haskell site for more assistance.
+In newer versions of Xcode (4.3 and newer), the standard /Developer/ folder has been removed. The Haskell Platforms released in 2011 assume that gcc is housed in /Developer/, so this may cause build failure. Please see the [Haskell site](http://haskell.1045720.n5.nabble.com/ghc-7-0-4-with-the-new-Xcode-4-3-td5493005.html) for more assistance.
