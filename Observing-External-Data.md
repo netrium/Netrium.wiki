@@ -39,4 +39,4 @@ After execution, the results returned show the Observable in action:
 
 # Next
 
-A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
+How to [add new elements](https://github.com/netrium/Netrium/wiki/Static-Data) to the language
