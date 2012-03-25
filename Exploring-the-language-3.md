@@ -76,6 +76,19 @@ The Decision Tree:
 
 ![Decision Tree](http://netrium.org/files/CondFoo.contract.dt.svg)
 
+## Making Complex Decisions
+
+Sometimes the decisions to be made are not simply Yes/No, but rather a complex chain of decisions, such as is found in a Gas Swing contract. A Gas Swing Contract allows the contract holder to make 3 decisions on regular schedule - to select a low, a normal or a high level of gas delivery. A snippet from the Decision Tree for a Gas Swing:
+
+![Choices](http://netrium.org/files/dectreechoice.png)
+
+The above diagram shows the two tiers of decisions required to make 3 possible selections. For example:
+
+* To select Normal delivery level, the contract execution process sets the choice "selection[normal]" to true;
+* To select Low delivery level, the contract execution process has to perform to selections: "selection[normal]" and "selection[low-high]" must be both false;
+* To select High delivery level, the contract execution process has to perform to selections: "selection[normal]" must be false and "selection[low-high]" must be true;
+
+Since these contracts are normally highly customised, it is normal for a custom user interface to be built to execute and manage them. In these cases, the user interface can easily be authored to hide this complexity.
 
 # Next
 
