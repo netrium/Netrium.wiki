@@ -6,9 +6,9 @@ These elements are:
 
 for example: cash, premiums, interest payments, initial margins etc.
 
-'''xml
+```xml
     <CashFlowTypeDecl name="cash"/>
-'''
+```
 
 ## Other 
 
