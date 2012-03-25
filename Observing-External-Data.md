@@ -1,5 +1,7 @@
 # Observing External Data
 
+Return to [Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
+
 In Netrium, almost all numbers and decisions that are exposed through the language can be accessed as Observables. Observables are time-dependent observations of either numeric or boolean data types.
 
 ```haskell
