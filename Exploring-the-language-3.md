@@ -1,5 +1,7 @@
 # Making Decisions
 
+[Increasing the Complexity](https://github.com/netrium/Netrium/wiki/Exploring-the-Language-1)
+
 Real world contracts include 4 main types of decision making:
 
 1. Or - when the contract holder has to make one choice or another at an instant in time;
