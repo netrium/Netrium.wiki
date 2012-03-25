@@ -1,5 +1,7 @@
 # Increasing the Complexity
 
+[Return to Language Overview](https://github.com/netrium/Netrium/wiki/Language)
+
 Through the power of combinators, the simple language elements be used to construct highly complex contracts with relative ease. Note, that unless otherwise specified, all Decision Tree visualisations have the acquisition time set to 2011-01-01 00:00:00.
 
 ## Joining two contracts
