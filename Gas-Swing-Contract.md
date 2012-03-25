@@ -22,5 +22,23 @@ Since the Decision Tree's built by Netrium as a result of compiling a contract a
 
 Due to the large size the syntax and decision trees are not embedded in this page. Direct links:
 
-[Syntax Tree](http://netrium.org/files/GasSwing.contract.st.svg)
-[Decision Tree](http://netrium.org/files/GasSwing.contract.dt.svg)
+* [Syntax Tree](http://netrium.org/files/GasSwing.contract.st.svg)
+* [Decision Tree](http://netrium.org/files/GasSwing.contract.dt.svg)
+
+When reading the diagrams, it is useful to understand the following:
+
+## Multi-Selection
+
+![Choices](http://netrium.org/files/dectreechoice.png)
+
+The above diagram shows the two tiers of decisions required to make 3 possible selections. For example:
+
+* To select Normal delivery level, the contract execution process sets the choice "selection[normal]" to true;
+* To select Low delivery level, the contract execution process has to perform to selections: "selection[normal]" and "selection[low-high]" must be both false;
+* To select High delivery level, the contract execution process has to perform to selections: "selection[normal]" must be false and "selection[low-high]" must be true;
+
+Since these contracts are normally highly customised, it is normal for a custom user interface to be built to execute and manage them. In these cases, the user interface can easily be authored to hide this complexity.
+
+## Read
+
+In order to limit the number of decisions that can be made by the contract, the contract has to hold some state. This is managed by `read`.
