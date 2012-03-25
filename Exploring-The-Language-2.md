@@ -27,6 +27,10 @@ The Decision Tree clearly shows the impact of time - in this case, the contract 
 
 ![Impact of Time](http://netrium.org/files/ImpactOfTime.contract.dt.svg)
 
+# Partial Executions
+
+In order to integrate the contracts into an executing system with live contracts, it is usually required to be able to partially execute a contract. The simulation process allows us to to this.
+
 # Next
 
 [Observing External Data](https://github.com/netrium/Netrium/wiki/Observing-External-Data)
