@@ -1,6 +1,6 @@
 One key feature of the Netrium Language is the ability to incorporate financial market elements directly into the language. Once declared in the Units.db.xml file, they can be used as if they were a part of the language. Note that this means that the declared items must comply with Haskell naming conventions - i.e. they must be a single word, and start with a lowercase letter.
 
-There is a sample `units.db.xml` file in the examples folder.
+There is a sample `units.db.xml` file in the [examples folder](https://github.com/netrium/Netrium/blob/master/examples/Units.db.xml).
 
 These elements are:
 
