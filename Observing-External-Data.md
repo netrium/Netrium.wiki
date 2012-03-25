@@ -24,7 +24,7 @@ Which is simply a user interface on top of the observable XML file:
        <Time>2012-03-24 09:25:01 UTC</Time>
        <ObservationSeries var="cpardFoo" type="Double">
            <SeriesEntry>
-             <Time>2010-03-24 00:00:00 UTC</Time>
+             <Time>2010-03-24 00:00:00 UTC</Time> <!-- start time -->
              <Double>1000</Double>
            </SeriesEntry>
            <SeriesUnbounded/> 
