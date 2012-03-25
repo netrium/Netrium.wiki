@@ -42,6 +42,19 @@ In order to integrate the contracts into an executing system with live contracts
 </SimulationInputs>
 ```
 
+# Dates and Calendars
+
+Haskell's standard Date handling libraries are normally relatively complex to work with. Netrium includes a suite of methods to ease working with dates and calendars. These have been extracted and outsourced into a more general project, available on Hackage.
+
+Features:
+
+* Find the first, next, previous day of type (weekend, business day, working day etc.)
+* Find the business day or working day _n_ days earlier or later
+* Count the number of business or working days etc in a calendar.
+* Easily construct a date or date time 
+* Add or subtract Days, Months, Quarters & Years
+* and more.
+
 # Next
 
 [Observing External Data](https://github.com/netrium/Netrium/wiki/Observing-External-Data)
