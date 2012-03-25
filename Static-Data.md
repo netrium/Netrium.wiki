@@ -46,4 +46,4 @@ Currencies, for example: gbp, eur, usd, yen etc.
 
 # Next
 
-A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
+To learn more, take a look through the [sample library](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
