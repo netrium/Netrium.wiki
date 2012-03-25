@@ -48,11 +48,7 @@ contract = One (Financial gbp cash (Just (Portfolio "cash")))
 
 ## Compiled Source
 
-Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), the system outputs an executable XML representation of the contract. This executable representation can then be run through the [visualisation process](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), which provide two important views on the contract:
-
-### Sample XML Contract
-
-This is the pretty-printed output of the Netrium Compiler for the above contract:
+Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), the system outputs an executable XML representation of the contract. This is the pretty-printed output of the Netrium Compiler for the above contract:
 
 ```xml
 <?xml version="1.0"?>
@@ -64,19 +60,19 @@ This is the pretty-printed output of the Netrium Compiler for the above contract
 </One>
 ```
 
+This executable representation can then be run through the [visualisation process](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), which provide two important views on the contract:
+
 ### Syntax Tree
 
 The Syntax Tree shows the structure of the contract, and can be invaluable in understanding path-dependant contracts. For the above simple example, the tree is:
 
-![Syntax Tree](http://netrium.org/files/Contract-Tree.png)
+![Syntax Tree](http://netrium.org/files/OneGBP.contract.st.svg)
 
 ### Decision Tree
 
 The Decision Tree shows the operational semantics of the contract. For the above sample, when setting acquisition time to 00:00:00 on 1/1/2011 is:
 
-![Decision Tree](http://netrium.org/files/Execution-Tree.png)
-
-
+![Decision Tree](http://netrium.org/files/OneGBP.contract.dt.svg)
 
 # Language Elements
 
