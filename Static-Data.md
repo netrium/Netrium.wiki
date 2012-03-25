@@ -10,12 +10,37 @@ for example: cash, premiums, interest payments, initial margins etc.
     <CashFlowTypeDecl name="cash"/>
 ```
 
-## Other 
+## Commodities 
 
-* Commodities, for example: gas, electricity, carbon, brentoil etc.
-* Units of Measure, for example: mwh, bbl, tons, thm, aau etc.
-* Locations, for example: nbp, uk, eu, ara, amprionHVG etc.
-* Currencies, for example: gbp, eur, usd, yen etc.
+```xml
+  <CommodityDecl name="gas"/>
+```
+
+Commodities, for example: gas, electricity, carbon, brentoil etc.
+
+## Units of Measure
+
+```xml
+   <UnitDecl name="mwh"/>
+```
+
+Units of Measure, for example: mwh, bbl, tons, thm, aau etc.
+
+## Locations
+
+```xml
+  <LocationDecl name="nbp"/>
+```
+
+Locations, for example: nbp, uk, eu, ara, amprionHVG etc.
+
+## Currencies
+
+```xml
+  <CurrencyDecl name="gbp"/>
+```
+
+Currencies, for example: gbp, eur, usd, yen etc.
 
 Once declared in the Units.db.xml file, they can be used as if they were a part of the language. Note that this means that the declared items must comply with Haskell naming conventions - i.e. they must be a single word, and start with a lowercase letter.
 
