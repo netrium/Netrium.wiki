@@ -94,4 +94,4 @@ Since these contracts are normally highly customised, it is normal for a custom 
 
 # Next
 
-[The role of Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
+[Stateful Contracts](https://github.com/netrium/Netrium/wiki/Stateful-Contracts)
