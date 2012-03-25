@@ -29,7 +29,16 @@ The Decision Tree clearly shows the impact of time - in this case, the contract 
 
 # Partial Executions
 
-In order to integrate the contracts into an executing system with live contracts, it is usually required to be able to partially execute a contract. The simulation process allows us to to this.
+In order to integrate the contracts into an executing system with live contracts, it is usually required to be able to partially execute a contract. The simulation process allows us to to this by adding a second `<Time>` element to the `<SimulationInputs>`
+
+```xml
+<?xml version="1.0"?>
+<SimulationInputs>
+    <Time>2012-03-24 09:25:01 UTC</Time> <!-- start -->
+    <Time>2012-04-24 09:25:01 UTC</Time> <!-- forced end -->
+    <Choices/> 
+</SimulationInputs>
+```
 
 # Next
 
