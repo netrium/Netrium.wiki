@@ -2,7 +2,9 @@ One key feature of the Netrium Language is the ability to incorporate financial 
 
 These elements are:
 
-* Cash Flow Types, for example: cash, premiums, interest payments, initial margins etc.
+## Cash Flow Types
+
+for example: cash, premiums, interest payments, initial margins etc.
 
 '''xml
  <CashFlowTypeDecl name="cash"/>
