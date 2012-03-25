@@ -3,8 +3,8 @@
 ## System Requirements
 
 * A Unix based (Linux or OS X) operating system, or Microsoft Windows
-* For very large contracts with a high number of conditional paths, you will at least 512mb of memory.  
-* Contract storage depends on a number of factors, and can easily be as large as 30mb per contract (when using the --fast compilation option).
+* For very large contracts with a high number of conditional paths, you will need at least 512mb of memory.  
+* Contract storage depends on a number of factors, and can easily be as large as 30mb per contract (when using the --fast compilation option. Without --fast, it can hit hundreds of mb).
 
 ## Dependencies
 
