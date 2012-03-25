@@ -7,7 +7,7 @@ These elements are:
 for example: cash, premiums, interest payments, initial margins etc.
 
 '''xml
- <CashFlowTypeDecl name="cash"/>
+    <CashFlowTypeDecl name="cash"/>
 '''
 
 * Commodities, for example: gas, electricity, carbon, brentoil etc.
