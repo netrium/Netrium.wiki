@@ -48,7 +48,7 @@ contract = One (Financial gbp cash (Just (Portfolio "cash")))
 
 ## Compiled Source
 
-Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), the system outputs an executable XML representation of the contract. This is the pretty-printed output of the Netrium Compiler for the above contract:
+Once run through the [Netrium compiler](https://github.com/netrium/Netrium/wiki/Command-Line-Tools), the system outputs an XML representation of the contract, known as the Intermediate Contract Language. This is the pretty-printed output of the Netrium Compiler for the above contract:
 
 ```xml
 <?xml version="1.0"?>
