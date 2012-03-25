@@ -17,3 +17,10 @@ contract =
         2
         [ (datetime 2012 10 (d-1) 16 00, date 2012 10 d)  | d <- [2..4] ]
 ```
+
+Since the Decision Tree's built by Netrium as a result of compiling a contract are immutable, the system creates the permutations needed for all options that are possible when running a contract. We can easily do this with highly complex contracts in Netrium due to Haskell's lazy evaluation - the parts of the tree being executed only exist at the time of inspection. As the contract is executed, the Netrium `simulate` process trims branches off the decision tree that represent decisions not taken, thereby reducing the complexity of the contract as it executes.
+
+Due to the large size the syntax and decision trees are not embedded in this page. Direct links:
+
+[Syntax Tree](http://netrium.org/files/GasSwing.contract.st.svg)
+[Decision Tree](http://netrium.org/files/GasSwing.contract.dt.svg)
