@@ -1,6 +1,6 @@
 # The role of Time
 
-[Return to Making Decisions](https://github.com/netrium/Netrium/wiki/Exploring-the-language-3)
+Return to [Making Decisions](https://github.com/netrium/Netrium/wiki/Exploring-the-language-3)
 
 Time is a critical element to Netrium. When executing a contract via `simulate`, a key parameter is the contract acquisition time. Take the following example:
 
