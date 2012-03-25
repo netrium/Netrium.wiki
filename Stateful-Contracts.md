@@ -2,7 +2,7 @@
 
 Return to [Making Decisions](https://github.com/netrium/Netrium/wiki/Exploring-the-language-3)
 
-Some contracts require the need to maintain some form of internal state, either for constraining decisions (for example, with a Virtual Power Plant or Gas Swing) or for performing stageful computations (for example, with a Weather Derivative).
+Some contracts require the need to maintain some form of internal state, either for constraining decisions (for example, with a Virtual Power Plant or [Gas Swing](https://github.com/netrium/Netrium/blob/master/examples/GasSwing.contract)) or for performing stageful computations (for example, with a [Weather Derivative](https://github.com/netrium/Netrium/blob/master/examples/WeatherContingent.contract)).
 
 Netrium uses the Read/LetIn keyword to allow state to be maintained inside the contract. Note that since Haskell variables are immutable, each instance of the keyword is actually working on an independent variable. It can be made to appear as if it is working on the same variable through variable name sharing.
 
