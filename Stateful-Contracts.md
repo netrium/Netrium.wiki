@@ -10,15 +10,15 @@ For the Gas Swing Contract, where the read/letin process is used to constrain th
 
 First, the contract sets the constraint:
 
-![Set Variable](http://netrium.org/files/SetVariable.png]
+![Set Variable](http://netrium.org/files/SetVariable.png)
 
 Next, the contract checks the state of the constraint:
 
-![Check Variable](http://netrium.org/files/CheckVariable.png]
+![Check Variable](http://netrium.org/files/CheckVariable.png)
 
 Finally, the contract alters the value in the constraint:
 
-![Mutate Variable](http://netrium.org/files/MutateVariable.png]
+![Mutate Variable](http://netrium.org/files/MutateVariable.png)
 # Next
 
 [The role of Time](https://github.com/netrium/Netrium/wiki/Exploring-The-Language-2)
