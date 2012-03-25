@@ -39,6 +39,19 @@ After execution, the results returned show the Observable in action:
 
 ![Edit Foo](http://netrium.org/files/ViewFooObsResult.png)
 
+## Observing boolean conditions on doubles
+
+There are many times in which the contract may need to observe a double, and convert that into a boolean condition. This is done very simply in Netrium, using standard relational operators. Below is a sample barrier option, in which the option can only be exercised if the observed temperature drops below 5 degrees.
+
+# Syntax Tree
+
+![Syntax Tree](http://netrium.org/files/BarrierOption.contract.st.svg)
+
+# Decision Tree
+
+![Decision Tree](http://netrium.org/files/BarrierOption.contract.dt.svg)
+
+
 # Next
 
 How to [add new elements](https://github.com/netrium/Netrium/wiki/Static-Data) to the language
