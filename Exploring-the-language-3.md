@@ -85,8 +85,8 @@ Sometimes the decisions to be made are not simply Yes/No, but rather a complex c
 The above diagram shows the two tiers of decisions required to make 3 possible selections. For example:
 
 * To select Normal delivery level, the contract execution process sets the choice "selection[normal]" to true;
-* To select Low delivery level, the contract execution process has to perform to selections: "selection[normal]" and "selection[low-high]" must be both false;
-* To select High delivery level, the contract execution process has to perform to selections: "selection[normal]" must be false and "selection[low-high]" must be true;
+* To select Low delivery level, the contract execution process has to perform the following selections: "selection[normal]" and "selection[low-high]" must be both false;
+* To select High delivery level, the contract execution process has to perform the following selections: "selection[normal]" must be false and "selection[low-high]" must be true;
 
 Since these contracts are normally highly customised, it is normal for a custom user interface to be built to execute and manage them. In these cases, the user interface can easily be authored to hide this complexity.
 
