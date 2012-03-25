@@ -3,9 +3,18 @@ One key feature of the Netrium Language is the ability to incorporate financial 
 These elements are:
 
 * Cash Flow Types, for example: cash, premiums, interest payments, initial margins etc.
+
+'''xml
+ <CashFlowTypeDecl name="cash"/>
+'''
+
 * Commodities, for example: gas, electricity, carbon, brentoil etc.
 * Units of Measure, for example: mwh, bbl, tons, thm, aau etc.
 * Locations, for example: nbp, uk, eu, ara, amprionHVG etc.
 * Currencies, for example: gbp, eur, usd, yen etc.
 
 Once declared in the Units.db.xml file, they can be used as if they were a part of the language. Note that this means that the declared items must comply with Haskell naming conventions - i.e. they must be a single word, and start with a lowercase letter.
+
+# Next
+
+A suite of samples is available [here](https://github.com/netrium/Netrium/wiki/Energy-Derivative-Samples).
