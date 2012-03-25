@@ -10,6 +10,8 @@ for example: cash, premiums, interest payments, initial margins etc.
     <CashFlowTypeDecl name="cash"/>
 '''
 
+## Other 
+
 * Commodities, for example: gas, electricity, carbon, brentoil etc.
 * Units of Measure, for example: mwh, bbl, tons, thm, aau etc.
 * Locations, for example: nbp, uk, eu, ara, amprionHVG etc.
