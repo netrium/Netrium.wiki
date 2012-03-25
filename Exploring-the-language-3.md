@@ -33,7 +33,7 @@ The Decision Tree:
 contract =  until cparbFoo (one (Financial gbp cash Nothing)) 
 ```
 
-In the above contract (which is rather abnormal!), the contract acquirer will receive one GBP unless at the moment of acquisition, the [external observable](https://github.com/netrium/Netrium/wiki/Observing-External-Data) `cparbFoo` has the value `True`. This is normally used for certain families of options.
+In the above contract (which is rather abnormal!), the contract acquirer will receive one GBP unless at the moment of acquisition, the [external observable](https://github.com/netrium/Netrium/wiki/Observing-External-Data) `cparbFoo` has the value `True`. This is normally used for certain families of options and limit contracts.
 
 The Syntax Tree:
 
