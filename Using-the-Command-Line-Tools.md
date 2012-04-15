@@ -14,14 +14,11 @@ Take this text, and save it to a file named ```demo.contact```
 
 To successfully compile the contract, we have to let Netrium know two key things: what 'gbp' and 'cash' mean, and what the type of 'cpardAmount' is.
 
-First, we will define 'gbp' and 'cash' by referencing the sample UnitsDb.xml file. Next, we will need to author a contract specific Observables file to define the types of variables declared in the contract. Create a file named 
+First, we will define 'gbp' and 'cash' by referencing the sample UnitsDb.xml file. Next, we will need to author a contract specific Observables file to define the types of variables declared in the contract. Create a file named ```demo.obsdb.xml``` and add the following text:
 
-```demo.obsdb.xml``` and add the following text:
+```xml
 <?xml version='1.0' ?>
 <ObservableDB>
   <ObservableDecl name="cpardAmount"><Double/></ObservableDecl>
 </ObservableDB>
-```xml
-
-
 ```
