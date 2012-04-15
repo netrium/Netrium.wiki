@@ -73,10 +73,85 @@ This will now compile the contract, and produce an output ```demo.contract.xml``
           >cash</CashFlowType></Financial></One></Scale></When></And>
 ```
 
-## Visualise the Contract
+## Step 4: Visualise the Contract
 
 Now that we have a contract that has been compiled, we can visualise it to see what it looks like in a tree form. To do this, we use the visualise command line tool:
 
 ```visualise demo.contract.xml --png```
 
 This command creates a PNG file named ```demo.contract.png``` representing the contract. Note that GraphViz is used internally, and it has limits to the size of PNG file that it can author. It is recommended for larger contracts that SVG files are used.
+
+## Step 5: Prepare a Contract Simulation
+
+To simulate the contract, we need to define what the simulation is. For the sake of a demo, lets assume that the contract is acquired on 2011-04-15 at 14:21:44 UTC, and that cpardAmount has a continuous value from 2011-04-15 00:00:00 UTC of 3.
+
+Copy the text below, and save it into ```demo.timeseries.xml``` file:
+
+```xml
+<?xml version="1.0"?>
+<SimulationInputs>
+	<Time>2011-04-15 14:21:44 UTC</Time>
+	<ObservationSeries type="Double" var="cpardAmount">
+		<SeriesEntry>
+			<Time>2011-04-15 00:00:00 UTC</Time>
+			<Double>3</Double>
+		</SeriesEntry>
+		<SeriesUnbounded/>
+	</ObservationSeries>
+	<Choices/>
+</SimulationInputs>
+```
+
+## Step 6: Execute the Contract Simulation
+
+In the command line, issue the command:
+
+```simulate demo.contract.xml demo.timeseries.xml demo.out.xml```
+
+This takes the compiled contract, ```demo.contract.xml``` and the time series file ```demo.timeseries.xml``` and outputs the simulation results to ```demo.out.xml```.
+
+Once executed, the file ```demo.out.xml``` will be created, which contains:
+
+```xml
+<?xml version='1.0' ?>
+<SimulationResult
+  ><SeriesEntry
+    ><Time
+    >2011-07-20 00:00:00 UTC</Time
+    ><Receive
+      ><Double
+      >3.0</Double
+      ><Financial
+        ><Currency
+        >gbp</Currency
+        ><CashFlowType
+        >cash</CashFlowType></Financial></Receive></SeriesEntry
+  ><SeriesEntry
+    ><Time
+    >2011-07-21 00:00:00 UTC</Time
+    ><Receive
+      ><Double
+      >3.0</Double
+      ><Financial
+        ><Currency
+        >gbp</Currency
+        ><CashFlowType
+        >cash</CashFlowType></Financial></Receive></SeriesEntry
+  ><Finished
+  /><Time
+  >2011-07-21 00:00:00 UTC</Time
+  ><Zero
+  /><ProcessState
+    ><Time
+    >2011-07-21 00:00:00 UTC</Time
+    ><BlockedThreads
+    /><RunnableThreads/></ProcessState></SimulationResult>
+```
+
+This shows:
+
+* The receipt of 3 gbp cash on 2011-07-20 at 00:00:00 UTC and 2011-07-21 at 00:00:00 UTC
+* The simulat process finished at 2011-07-21 at 00:00:00 UTC
+* There were no remaining Blocked or Runnable threads
+
+Depending on how the simulation is defined, the system can be left with threads blocked by exhausted data (there is missing observable data required for further execution), or left in an otherwise runnable state (such as with a Anytime/Until contract).
