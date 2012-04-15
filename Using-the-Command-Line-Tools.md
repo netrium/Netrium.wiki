@@ -32,7 +32,7 @@ Note that there is an Observable Declaration for ```cpardAmount```, and it has a
 
 [UnitsDB files](https://github.com/netrium/Netrium/wiki/Static-Data) are used to introduce new language elements into Netrium to add various static data elements, such as currencies, cash flow types etc.
 
-For this sample, copy the ```Units.DB.xml``` file from the examples folder into your working folder. 
+For this sample, copy the ```Units.DB.xml``` file from the [examples folder](https://github.com/netrium/Netrium/tree/master/examples) into your working folder. 
 
 ## Step 3: Compile the contract
 
@@ -42,4 +42,33 @@ In a command line window, we will need to now issue the command:
 normalise --obs-db=demo.obsdb.xml --units-db=units.db.xml demo.contract
 ```
 
-This will now compile the contract, and produce an output ```demo.contract.xml``` file which we can use further.
+This will now compile the contract, and produce an output ```demo.contract.xml``` file which we can use further. For information, the contract now looks as follows:
+
+```xml
+<?xml version='1.0' ?>
+<And
+  ><When
+    ><At
+    >2011-07-20 00:00:00 UTC</At
+    ><Scale
+      ><NamedVal
+      >cpardAmount</NamedVal
+      ><One
+        ><Financial
+          ><Currency
+          >gbp</Currency
+          ><CashFlowType
+          >cash</CashFlowType></Financial></One></Scale></When
+  ><When
+    ><At
+    >2011-07-21 00:00:00 UTC</At
+    ><Scale
+      ><NamedVal
+      >cpardAmount</NamedVal
+      ><One
+        ><Financial
+          ><Currency
+          >gbp</Currency
+          ><CashFlowType
+          >cash</CashFlowType></Financial></One></Scale></When></And>
+```
