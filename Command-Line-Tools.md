@@ -4,6 +4,8 @@ Whilst the Net­rium Con­tract Engin­eer is the most pro­duct­ive mech­an­
 
 Net­rium offers three com­mand line tools, all of which are cross plat­form and have been extens­ively tested on Linux, Microsoft Win­dows and OS X.
 
+See also [Using the Command Line Tools](https://github.com/netrium/Netrium/wiki/Using-the-Command-Line-Tools)
+
 ## Inter­me­di­ate Con­tract Format
 
 All the com­mand line tools either pro­duce or con­sume the Inter­me­di­ate Con­tract Format. This XML based rep­res­ent­a­tion of a con­tract is the basis for execut­ing the con­tract and can be cross com­piled into other tech­no­lo­gies, such as C. Once in the Inter­me­di­ate Con­tract Format, the Con­tract is no longer in a Haskell form.
