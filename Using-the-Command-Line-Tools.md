@@ -42,7 +42,7 @@ In a command line window, we will need to now issue the command:
 normalise --obs-db=demo.obsdb.xml --units-db=units.db.xml demo.contract
 ```
 
-This will now compile the contract, and produce an output ```demo.contract.xml``` file which we can use further. For information, the contract now looks as follows:
+This will now compile the contract, and produce an output ```demo.contract.xml``` file which we can use further. For information, the contract now looks (note the relatively non-standard HaXml formatting; this can be turned off by using the ```--fast``` flag) as follows:
 
 ```xml
 <?xml version='1.0' ?>
@@ -72,3 +72,11 @@ This will now compile the contract, and produce an output ```demo.contract.xml``
           ><CashFlowType
           >cash</CashFlowType></Financial></One></Scale></When></And>
 ```
+
+## Visualise the Contract
+
+Now that we have a contract that has been compiled, we can visualise it to see what it looks like in a tree form. To do this, we use the visualise command line tool:
+
+```visualise demo.contract.xml --png```
+
+This command creates a PNG file named ```demo.contract.png``` representing the contract. Note that GraphViz is used internally, and it has limits to the size of PNG file that it can author. It is recommended for larger contracts that SVG files are used.
