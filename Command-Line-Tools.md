@@ -59,8 +59,8 @@ Usage: `visualise <contract.xml> [<output>]`
 <table>
 <tr><th>Option</th><th>Use</th></tr>
 <tr><td>--syntax-tree</td><td>Outputs the Syntax Tree</td></tr>
-<tr><td>--decision-tree</td><td>Outputs the contract Decision Tree</td></tr>
-<tr><td>--start-time=TIME</td><td>Required for Decision Tree mode. This is the time at which the contract is acquired.</td></tr>
+<tr><td>--decision-tree</td><td>Outputs the contract Decision Tree.</td></tr>
+<tr><td>--start-time=TIME</td><td>Required for Decision Tree mode. This is the time at which the contract is acquired. For example: --start-time="2018-05-01 23:59:59"</td></tr>
 <tr><td>--tree-depth=NUM</td><td>Limits the tree depth to a fixed amount. Default is 8.</td></tr>
 <tr><td>--svg</td><td>Outputs a SVG file</td></tr>
 <tr><td>--png</td><td>Outputs a PNG file. Depending on the operating system, the size of PNG may be constrained by the GraphViz runtime. SVG is recommended for all complex contracts.</td></tr>

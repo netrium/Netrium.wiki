@@ -2,10 +2,6 @@
 
 Integrating Netrium with existing and greenfield systems is relatively easy, as all inputs and outputs are either XML or plain text. Additionally, all command line tools can easily be exposed via a network service or executed via a host process.
 
-## XML Definitions
-
-(TBC)
-
 ## Optimisations
 
 There are two optimisations possible with the Netrium command line tools:
